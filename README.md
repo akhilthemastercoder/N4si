@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Akhil Boddu</h1>
-<h3 align="center">Junior at Frisco High School-Aspiring AI Machine Learning Engineer/Quant</h3>
+<h3 align="center">Junior at Frisco High School-Aspiring AI Machine Learning Engineer</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=akhilthemastercoder&label=Profile%20views&color=0e75b6&style=flat" alt="akhilthemastercoder" /> </p>
 
